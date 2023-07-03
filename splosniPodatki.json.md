@@ -1,4 +1,4 @@
-# Format datoteke
+# Vsebina podatkov
 
 | Nivo 1      | Nivo 2      | Nivo 3      | Opis        |
 | ----------- | ----------- | ----------- | ----------- |
@@ -22,7 +22,7 @@
 | stevilkaElaborata| | | _Številka elaborata_ |
 | datum| | | _Datum in kraj elaborata_ |
 
-# Primer
+# Primer strukture
 ```
 {
     "stavba": {
