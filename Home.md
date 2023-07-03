@@ -26,6 +26,6 @@ Za namestitev teh komponent v okolju Windows sledite naslednjim korakom:
 ## Kako pa potem pripravim elaborat in izračunam gradbeno fiziko?
 
 1. Ustvarite mapo za elaborat kjerkoli na vašem računalniku (npr. `D:\Projekti\p2023\03_StanovanjskaHiša\PZI\GradbenaFizika`)
-2. Ustvarite podmapo `podatki`, vanjo pa z urejevalnikom besedil shranite .json datoteke z vhodnimi podatki elaborata; začnite s `splosniPodatki.json`
+2. Ustvarite podmapo `podatki`, vanjo pa z urejevalnikom besedil shranite .json datoteke z vhodnimi podatki elaborata; začnite s [splosniPodatki.json](https://github.com/malamalca/pures3/wiki/splosniPodatki.json)
 3. Ko so vsi vhodni podatki pripravljeni, zaženite ukazno vrstico in v mapi elaborata sprožite izračun z ukazom `C:\PHPures3\bin\pures IzracunProjekta`
 4. V podmapi pdf se po uspešnem izračunu izdelata datoteki `elaborat.pdf` in `izkaz.pdf` za predmetni projekt
