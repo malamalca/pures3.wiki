@@ -1,0 +1,1 @@
+# Vsebina splošnih podatkov projekta
