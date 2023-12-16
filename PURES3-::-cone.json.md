@@ -40,7 +40,7 @@
 | &rarr;             | **izmenjava** |             | Izmenjava dovedenega zraka [h<sup>-1</sup>]; lahko se poda namesto "volumenDovedenegaZraka"; v tem primeru se volumen izračuna kot `izmenjava * netoProstornina`  |
 | &rarr;             | &rarr;        | ogrevanje   | Izmenjava dovedenega zraka v času ogrevanja (pozimi) |
 | &rarr;             | &rarr;        | hlajenje    | Izmenjava dovedenega zraka v času hlajenja (poleti) |
-| &rarr;             | izkoristek    |             | Izkoristek prezračevalnega sistema z rekuperacijo; samo pri `"vrsta": "rekuperacija"`
+| &rarr;             | izkoristek    |             | Izkoristek prezračevalnega sistema z rekuperacijo; samo pri `"prezracevanje.vrsta": "rekuperacija"`
 |                    |               |             | |
 | **ovoj**           |               |             | Podatki o ovoju cone - seznam transparentnih in netransparentnih konstrukcij, ki definirajo ovoj |
 
