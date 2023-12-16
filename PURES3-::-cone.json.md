@@ -12,6 +12,7 @@
 | sirina             |               |             | Širina cone [m]  |
 | etaznaVisina       |               |             | Etažna višina cone [m]  |
 | steviloEtaz        |               |             | Število etaž cone |
+| deltaPsi           |               |             | Dodatek [W/m2K] k U vrednosti konstrukcij v primeru, da niso specificirani toplotni mostovi |
 |                    |               |             | |
 | notranjaTOgrevanje |               |             | Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)<br />stanovanjske stavbe 20°C, ostale 22°C |
 | notranjaTHlajenje  |               |             | Notranja temperatura v času hlajenja (TSG tabela 6.1.2)<br />stanovanjske stavbe 26°C, ostale 25°C  |
@@ -32,13 +33,15 @@
 | &rarr;             | dnevnaKolicina|             | Dnevna količina tople vode po osebi |
 |                    |               |             | |
 | **prezracevanje**  |               |             | Podatki o prezračevanju cone za izračun ventilacijskih izgub |
-| &rarr;             | vrsta         |             | Vrsta prezračevanja (**naravno**, **mehansko,**, **rekuperacija**) |
+| &rarr;             | vrsta         |             | Vrsta prezračevanja (**naravno**, **mehansko**, **rekuperacija**) |
 | &rarr;             | volumenDovedenegaZraka |    | Volumni dovedenega zraka [m3/h]; namesto tega se lahko poda polje "izmenjava"   |
 | &rarr;             | &rarr;        | ogrevanje   | Volumni dovedenega zraka v času ogrevanja (pozimi) |
 | &rarr;             | &rarr;        | hlajenje    | Volumni dovedenega zraka v času hlajenja (poleti) |
 | &rarr;             | izmenjava     |             | Izmenjava dovedenega zraka [h<sup>-1</sup>]; lahko se poda namesto "volumenDovedenegaZraka"; v tem primeru se volumen izračuna kot `izmenjava * netoProstornina`  |
 | &rarr;             | &rarr;        | ogrevanje   | Izmenjava dovedenega zraka v času ogrevanja (pozimi) |
 | &rarr;             | &rarr;        | hlajenje    | Izmenjava dovedenega zraka v času hlajenja (poleti) |
+|                    |               |             | |
+| **ovoj**           |               |             | Podatki o ovoju cone - seznam transparentnih in netransparentnih konstrukcij, ki definirajo ovoj |
 
 # Primer strukture
 ```
