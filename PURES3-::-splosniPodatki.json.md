@@ -6,7 +6,7 @@
 | &rarr; | naziv | | _Naziv elaborata oz. predmetne stavbe_ |
 | &rarr; | lokacija| | _Lokacija gradnje - kraj, ulica,.._ |
 | &rarr; | KO | | _Katastrska občina_ |
-| &rarr; | parcele | [] | _Seznam predmetnih parcel (npr. `123/4`)_ |
+| &rarr; | parcele | [] | _Seznam predmetnih parcel (npr. `"123/4", "234/5"`)_ |
 | &rarr; | koordinate| | |
 | &rarr; | &rarr; | X | _X koordinata lokacije v GK sistemu_ |
 | &rarr; | &rarr; | Y | _Y koordinata lokacije v GK sistemu_ |
