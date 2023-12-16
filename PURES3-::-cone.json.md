@@ -16,29 +16,29 @@
 | notranjaTOgrevanje |               |             | Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)<br />stanovanjske stavbe 20°C, ostale 22°C |
 | notranjaTHlajenje  |               |             | Notranja temperatura v času hlajenja (TSG tabela 6.1.2)<br />stanovanjske stavbe 26°C, ostale 25°C  |
 |                    |               |             | |
-| infiltracija       |               |             | Infiltracija zraka |
+| **infiltracija**   |               |             | Infiltracija zraka |
 | &rarr;             | n50           |             | Stopnja tesnosti stavbe [h<sup>-1</sup>] |
 | &rarr;             | lega          |             | Lega stavbe za izračun vpliva vetra:<br />-"**izpostavljena**" - Stavbe na odprtem podeželju, visoke stavbe v mestih <br />-"**delnoIzpostavljena** - Stavbe na podeželju obdane z drevesi, stavbe obkrožene z drugimi stavbami, predmestja", <br />-"**neizpostavljena** - stavbe v mestih povprečne višine, stavbe v gozdovih" |
 | &rarr;             | zavetrovanost |             | Število izpostavljenih površin/fasad:<br />-"**enaFasada**" - Ena fasada izpostavljena vetru <br />-"**vecFasad**" - Več fasad izpostavljenih vetru |
-
-| &rarr; | naziv | | _Naziv elaborata oz. predmetne stavbe_ |
-| &rarr; | lokacija| | _Lokacija gradnje - kraj, ulica,.._ |
-| &rarr; | KO | | _Katastrska občina_ |
-| &rarr; | parcele | [] | _Seznam predmetnih parcel (npr. `"123/4", "234/5"`)_ |
-| &rarr; | koordinate| | |
-| &rarr; | &rarr; | X | _X koordinata lokacije v GK sistemu_ |
-| &rarr; | &rarr; | Y | _Y koordinata lokacije v GK sistemu_ |
-| &rarr; | klasifikacija | | _CC-Si klasifikacija stavbe_ |
-| &rarr; | vrsta| | _Vrsta stavbe po TSG ("enostavna", "manjzahtevna", "zahtevna")_ |
-| &rarr; | tip | | _Tip gradnje ("nova", "celovitaobnova")_ |
-| &rarr; | javna| | _Ali je predmetna stavba javna ali ne (true/false)_ |
-| investitorji | [] | | |
-| &rarr; | naziv | | _Naziv podjetja ali ime in priimek_ |
-| &rarr; | naslov | | _Ulica, poštna št., kraj_ |
-| vodjaProjekta | | | _Naziv vodje projekta in ZAPS/IZS številka_ |
-| izdelovalec| | | _Naziv izdelovalca elaborata_ |
-| stevilkaElaborata| | | _Številka elaborata_ |
-| datum| | | _Datum in kraj elaborata_ |
+|                    |               |             | |
+| **notranjiViri**   |               |             | Specifični sensibilni toplotni tok (TSG tabela 7.1.1) |
+| &rarr;             | ogrevanje     |             | V času ogrevanja stavbe (pozimi) |
+| &rarr;             | hlajenje      |             | V času hlajenja stavbe (poleti) |
+|                    |               |             | |
+| toplotnaKapaciteta |               |             | Specifična toplotna kapaciteta [J/m2K] na m2 uporabne površine (TSG tabela 8.10.1)<br />- okna, vrata,... 0 J/m2K<br />- zelo lahke konstrukcije ... 80.000 J/m2K<br />- lahke konstrukcije ... 100.000 J/m2K<br />- srednje težke konstrukcije ... 165.000 J/m2K<br />- težke konstrukcije ... 260.000 J/m2K<br />- zelo težke konstrukcije ... 370.000 J/m2K |
+|                    |               |             | |
+| **TSV**            |               |             | Potrebe po topli sanitarni vodi |
+| &rarr;             | steviloOseb   |             | Število oseb |
+| &rarr;             | dnevnaKolicina|             | Dnevna količina tople vode po osebi |
+|                    |               |             | |
+| **prezracevanje**  |               |             | Podatki o prezračevanju cone za izračun ventilacijskih izgub |
+| &rarr;             | vrsta         |             | Vrsta prezračevanja (**naravno**, **mehansko,**, **rekuperacija**) |
+| &rarr;             | volumenDovedenegaZraka |    | Volumni dovedenega zraka [m3/h]; namesto tega se lahko poda polje "izmenjava"   |
+| &rarr;             | &rarr;        | ogrevanje   | Volumni dovedenega zraka v času ogrevanja (pozimi) |
+| &rarr;             | &rarr;        | hlajenje    | Volumni dovedenega zraka v času hlajenja (poleti) |
+| &rarr;             | izmenjava     |             | Izmenjava dovedenega zraka [h<sup>-1</sup>]; lahko se poda namesto "volumenDovedenegaZraka"; v tem primeru se volumen izračuna kot `izmenjava * netoProstornina`  |
+| &rarr;             | &rarr;        | ogrevanje   | Izmenjava dovedenega zraka v času ogrevanja (pozimi) |
+| &rarr;             | &rarr;        | hlajenje    | Izmenjava dovedenega zraka v času hlajenja (poleti) |
 
 # Primer strukture
 ```
