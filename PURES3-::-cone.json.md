@@ -34,12 +34,13 @@
 |                    |               |             | |
 | **prezracevanje**  |               |             | Podatki o prezračevanju cone za izračun ventilacijskih izgub |
 | &rarr;             | vrsta         |             | Vrsta prezračevanja (**naravno**, **mehansko**, **rekuperacija**) |
-| &rarr;             | volumenDovedenegaZraka |    | Volumni dovedenega zraka [m3/h]; namesto tega se lahko poda polje "izmenjava"   |
+| &rarr;             | **volumenDovedenegaZraka** |    | Volumni dovedenega zraka [m3/h]; namesto tega se lahko poda polje "izmenjava"   |
 | &rarr;             | &rarr;        | ogrevanje   | Volumni dovedenega zraka v času ogrevanja (pozimi) |
 | &rarr;             | &rarr;        | hlajenje    | Volumni dovedenega zraka v času hlajenja (poleti) |
-| &rarr;             | izmenjava     |             | Izmenjava dovedenega zraka [h<sup>-1</sup>]; lahko se poda namesto "volumenDovedenegaZraka"; v tem primeru se volumen izračuna kot `izmenjava * netoProstornina`  |
+| &rarr;             | **izmenjava** |             | Izmenjava dovedenega zraka [h<sup>-1</sup>]; lahko se poda namesto "volumenDovedenegaZraka"; v tem primeru se volumen izračuna kot `izmenjava * netoProstornina`  |
 | &rarr;             | &rarr;        | ogrevanje   | Izmenjava dovedenega zraka v času ogrevanja (pozimi) |
 | &rarr;             | &rarr;        | hlajenje    | Izmenjava dovedenega zraka v času hlajenja (poleti) |
+| &rarr;             | izkoristek    |             | Izkoristek prezračevalnega sistema z rekuperacijo; samo pri `"vrsta": "rekuperacija"`
 |                    |               |             | |
 | **ovoj**           |               |             | Podatki o ovoju cone - seznam transparentnih in netransparentnih konstrukcij, ki definirajo ovoj |
 
