@@ -4,6 +4,7 @@
 |-------------------------------------------------------------------|-------|---------------|-------------------|
 | IZRAČUN PO POVRŠINSKI MASI                    				                                                |
 | Modul blok MB 30; zid 29cm                                        | 300.0 |               | Izr. po masi      |
+| Modul blok MB 25; zid 24cm                                        | 240.0 |               | Izr. po masi      |
 | Modul blok MB 30; zid 19cm                                        | 190.0 |               | Izr. po masi      |
 | Ytong TB 40, 350 kg/m3                                            | 150.0 |               | Izr. po masi      |
 | Armirani beton 2300, 12 cm                                        | 276.0 |               | Izr. po masi      |
