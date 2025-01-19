@@ -1,4 +1,4 @@
-# Osnovni podatki
+# Opis datoteke
 
 Datoteka cone.json vsebuje definicijo vseh con v stavbi. Seznam con je definiran kot array objektov:
 
@@ -8,7 +8,7 @@ Datoteka cone.json vsebuje definicijo vseh con v stavbi. Seznam con je definiran
 
 Vsaka cona vsebuje splošne podatke, ti so neposredno v 1. nivoju objekta, kot so "id", "naziv", "klasifikacija",... in sestavljene podatke (pod-objekte) kot so "infiltracija", "TSV",..
 
-## Splošni podatki cone
+# Splošni podatki cone
 
 __`` id ``__
 > Šifra cone, ki je lahko poljubna (kratka) beseda, kot npr. "Po-1"
