@@ -51,6 +51,47 @@ __`` deltaPsi ``__
   energetsko zahtevne stavbe. Izračuni morajo biti priloženi tehničnemu poročilu, vrednosti Ψ<sub>tb</sub>
   in χ<sub>tb</sub> pa navedene v izkazu.
 
+> [!WARNING]
+> PHPures še ne omogoča ročni vnos linijskih in točkovnih toplotnih mostov!
+
+__`` toplotnaKapaciteta ``__
+> Specifična toplotna kapaciteta [J/m²K] na m2 uporabne površine (TSG tabela 8.10.1)  
+> 
+> | Konstrukcija               | Opis                                                                     | J/m²K     |
+> |----------------------------|--------------------------------------------------------------------------|----------:| 
+> | okna, vrata                |                                                                          | 0         |
+> | zelo lahke konstrukcije    | Mavčne plošče, lesene obloge,...                                         | 80.000    |
+> | lahke konstrukcije         | 5-10 cm votle opeke ali penjenega betona, masivne lesene konstrukcije,.. | 100.000   |
+> | srednje težke konstrukcije | 10-20 cm votle opeke ali penjenega betona, vsaj 7cm masivne opeke,...    | 165.000   |
+> | težke konstrukcije         | 7-12 cm masivne opeke ali betona,..                                      | 260.000   |
+> | zelo težke konstrukcije    | >12 cm polne opeke ali betona,..                                         | 370.000   |
+
+__`` notranjaTOgrevanje ``__
+> Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)  
+  Stanovanjske stavbe 20°C, ostale 22°C
+
+__`` notranjaTHlajenje ``__
+> Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)  
+  Stanovanjske stavbe 26°C, ostale 25°C
+
+[__`` > infiltracija ``__](#infiltracija)
+> Podobjekt za infiltracijo zraka v coni.
+
+[__`` > notranjiViri ``__](#notranji-viri)
+> Podobjekt za podatke o notranjih virih v coni.
+
+[__`` > TSV ``__](#tsv)
+> Podobjekt za podatke o topli sanitarni vodi v coni.
+
+[__`` > razsvetljava ``__](#razsvetljava)
+> Podobjekt za podatke o razsvetljavi v coni.
+
+[__`` > prezracevanje ``__](#prezracevanje)
+> Podobjekt za podatke o prezračevanju v coni.
+
+[__`` > ovoj ``__](#ovoj)
+> Podobjekt za podatke o ovoju cone.
+
 # Vsebina podatkov
 
 | Nivo 1             | Nivo 2        | Nivo 3      | Opis        |
