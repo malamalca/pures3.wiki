@@ -38,6 +38,18 @@ __`` sirina ``__
 __`` etaznaVisina ``__
 > Etažna višina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
 
+__`` steviloEtaz ``__
+> Število etaž v coni. Uporablja se predvsem za določevanje dolžine razvodov.
+
+__`` deltaPsi ``__
+> TSG-004, 8.1.2, 3. odstavek:  
+  Za energetsko manj zahtevne stavbe se vpliv toplotnih mostov lahko upošteva z dodatkom ΔΨ<sub>tb</sub>
+  specifičnemu koeficientu transmisijskih toplotnih izgub H'<sub>tr</sub> in sicer z vrednostjo
+  ΔΨ<sub>tb</sub>=0,04 W/(m²K) pri novogradnjah in pri rekonstruiranih stavbah, ter z vrednostjo
+  ΔΨ<sub>tb</sub>=0,06 W/(m²K) pri obstoječih stavbah. Linijska Ψ<sub>tb</sub> W/(mK) in točkovna 
+  χ<sub>tb</sub> (W/K) toplotna prehodnost toplotnega mostu se lahko določi tudi po metodologiji za
+  energetsko zahtevne stavbe. Izračuni morajo biti priloženi tehničnemu poročilu, vrednosti Ψ<sub>tb</sub>
+  in χ<sub>tb</sub> pa navedene v izkazu.
 
 # Vsebina podatkov
 
