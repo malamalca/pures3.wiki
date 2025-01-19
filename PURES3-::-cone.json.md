@@ -92,6 +92,24 @@ __`` notranjaTHlajenje ``__
 [__`` > ovoj ``__](#ovoj)
 > Podobjekt za podatke o ovoju cone.
 
+## Infiltracija
+
+__`` n50 ``__
+> Stopnja tesnosti stavbe [h<sup>-1</sup>]  
+  Število izmenjav zraka pri dogovorjeni (predpisani) razliki v zračnem tlaku v stavbi in v okolici,
+  ki se ustvari z ventilatorjem v času preizkusa tesnosti, če ni navedeno drugače, pri 50 Pa
+
+__`` lega ``__
+> Lega stavbe za izračun vpliva vetra:
+> - "**izpostavljena**" - Stavbe na odprtem podeželju, visoke stavbe v mestih 
+> - "**delnoIzpostavljena**" - Stavbe na podeželju obdane z drevesi, stavbe obkrožene z drugimi stavbami, predmestja,
+> - "**neizpostavljena**" - stavbe v mestih povprečne višine, stavbe v gozdovih
+
+__`` zavetrovanost ``__
+> Število izpostavljenih površin/fasad:  
+> - "**enaFasada**" - Ena fasada izpostavljena vetru
+> - "**vecFasad**" - Več fasad izpostavljenih vetru
+
 # Vsebina podatkov
 
 | Nivo 1             | Nivo 2        | Nivo 3      | Opis        |
