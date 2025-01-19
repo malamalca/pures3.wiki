@@ -1,3 +1,44 @@
+# Osnovni podatki
+
+Datoteka cone.json vsebuje definicijo vseh con v stavbi. Seznam con je definiran kot array objektov:
+
+```
+[{cona1}, {cona2}, ...]
+```
+
+Vsaka cona vsebuje splošne podatke, ti so neposredno v 1. nivoju objekta, kot so "id", "naziv", "klasifikacija",... in sestavljene podatke (pod-objekte) kot so "infiltracija", "TSV",..
+
+## Splošni podatki cone
+
+__`` id ``__
+> Šifra cone, ki je lahko poljubna (kratka) beseda, kot npr. "Po-1"
+
+__`` naziv ``__
+> Naziv/ime cone, ki jo opisno določa. Npr. "Ogrevan prostor 1"
+
+__`` klasifikacija ``__
+> Šifra klasifikacije cone za mesečno metodo po standardu SIST ISO 18523-1 oz. TSG-004 tabela 2.1  
+Ena od vrednosti iz seznama "St-1", "St-2", "St-3", "Go-1", "Ho-1", "Po-1", "In-1", "Sd-1", "Ra-1", "Kn-1", "Iz-1", "Iz-2", "Bo-1", "Sp-1"
+
+__`` brutoProstornina ``__
+> Prostornina v m<sup>3</sup>, ki jo omejuje toplotni ovoj cone
+
+__`` netoProstornina ``__
+> Prostornina zraka v kondicionirani coni v m<sup>3</sup>
+
+__`` ogrevanaPovrsina ``__
+> Kondicionirana površina cone m<sup>2</sup>
+
+__`` dolzina``__
+> Dolžina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
+
+__`` sirina ``__
+> Širina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
+
+__`` etaznaVisina ``__
+> Etažna višina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
+
+
 # Vsebina podatkov
 
 | Nivo 1             | Nivo 2        | Nivo 3      | Opis        |
