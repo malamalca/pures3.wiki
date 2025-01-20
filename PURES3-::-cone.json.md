@@ -138,51 +138,65 @@ __`` ogrevanje ``__
 __`` hlajenje ``__
 > Notranji viri v času hlajenja cone v W/m²
 
-# Vsebina podatkov
+## TSV
+Potrebe po topli sanitarni vodi. V primeru, da se v podobjektu TSV posameznih parametrov sanitarne vode ne podaja,
+se avtomatsko upoštavajo parametri po TSG oz. po standardu. Če podobjekta "TSV" ni vključenega v coni, bo energija
+za pripravo tople sanitarne vode znašala 0.
 
-| Nivo 1             | Nivo 2        | Nivo 3      | Opis        |
-| ------------------ | ------------- | ----------- | ----------- |
-| id                 |               |             | Id oznaka   |
-| naziv              |               |             | Naziv cone  |
-| klasifikacija      |               |             | Klasifikacija cone (TSG tabela 2.1   |
-| brutoProstornina   |               |             | Bruto prostornina cone [m3]  |
-| netoProstornina    |               |             | Neto prostornina cone [m3]  |
-| ogrevanaPovrsina   |               |             | Ogrevana površina cone [m2]  |
-| dolzina            |               |             | Dolžina cone [m]  |
-| sirina             |               |             | Širina cone [m]  |
-| etaznaVisina       |               |             | Etažna višina cone [m]  |
-| steviloEtaz        |               |             | Število etaž cone |
-| deltaPsi           |               |             | Dodatek [W/m2K] k U vrednosti konstrukcij v primeru, da niso specificirani toplotni mostovi |
-|                    |               |             | |
-| notranjaTOgrevanje |               |             | Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)<br />stanovanjske stavbe 20°C, ostale 22°C |
-| notranjaTHlajenje  |               |             | Notranja temperatura v času hlajenja (TSG tabela 6.1.2)<br />stanovanjske stavbe 26°C, ostale 25°C  |
-|                    |               |             | |
-| **infiltracija**   |               |             | Infiltracija zraka |
-| &rarr;             | n50           |             | Stopnja tesnosti stavbe [h<sup>-1</sup>] |
-| &rarr;             | lega          |             | Lega stavbe za izračun vpliva vetra:<br />-"**izpostavljena**" - Stavbe na odprtem podeželju, visoke stavbe v mestih <br />-"**delnoIzpostavljena** - Stavbe na podeželju obdane z drevesi, stavbe obkrožene z drugimi stavbami, predmestja", <br />-"**neizpostavljena** - stavbe v mestih povprečne višine, stavbe v gozdovih" |
-| &rarr;             | zavetrovanost |             | Število izpostavljenih površin/fasad:<br />-"**enaFasada**" - Ena fasada izpostavljena vetru <br />-"**vecFasad**" - Več fasad izpostavljenih vetru |
-|                    |               |             | |
-| **notranjiViri**   |               |             | Specifični sensibilni toplotni tok (TSG tabela 7.1.1) |
-| &rarr;             | ogrevanje     |             | V času ogrevanja stavbe (pozimi) |
-| &rarr;             | hlajenje      |             | V času hlajenja stavbe (poleti) |
-|                    |               |             | |
-| toplotnaKapaciteta |               |             | Specifična toplotna kapaciteta [J/m2K] na m2 uporabne površine (TSG tabela 8.10.1)<br />- okna, vrata,... 0 J/m2K<br />- zelo lahke konstrukcije ... 80.000 J/m2K<br />- lahke konstrukcije ... 100.000 J/m2K<br />- srednje težke konstrukcije ... 165.000 J/m2K<br />- težke konstrukcije ... 260.000 J/m2K<br />- zelo težke konstrukcije ... 370.000 J/m2K |
-|                    |               |             | |
-| **TSV**            |               |             | Potrebe po topli sanitarni vodi |
-| &rarr;             | steviloOseb   |             | Število oseb |
-| &rarr;             | dnevnaKolicina|             | Dnevna količina tople vode po osebi |
-|                    |               |             | |
-| **prezracevanje**  |               |             | Podatki o prezračevanju cone za izračun ventilacijskih izgub |
-| &rarr;             | vrsta         |             | Vrsta prezračevanja (**naravno**, **mehansko**, **rekuperacija**) |
-| &rarr;             | **volumenDovedenegaZraka** |    | Volumni dovedenega zraka [m3/h]; namesto tega se lahko poda polje "izmenjava"   |
-| &rarr;             | &rarr;        | ogrevanje   | Volumni dovedenega zraka v času ogrevanja (pozimi) |
-| &rarr;             | &rarr;        | hlajenje    | Volumni dovedenega zraka v času hlajenja (poleti) |
-| &rarr;             | **izmenjava** |             | Izmenjava dovedenega zraka [h<sup>-1</sup>]; lahko se poda namesto "volumenDovedenegaZraka"; v tem primeru se volumen izračuna kot `izmenjava * netoProstornina`  |
-| &rarr;             | &rarr;        | ogrevanje   | Izmenjava dovedenega zraka v času ogrevanja (pozimi) |
-| &rarr;             | &rarr;        | hlajenje    | Izmenjava dovedenega zraka v času hlajenja (poleti) |
-| &rarr;             | izkoristek    |             | Izkoristek prezračevalnega sistema z rekuperacijo; samo pri `"prezracevanje.vrsta": "rekuperacija"`
-|                    |               |             | |
-| **ovoj**           |               |             | Podatki o ovoju cone - seznam transparentnih in netransparentnih konstrukcij, ki definirajo ovoj |
+__`` steviloOseb ``__
+> Število oseb/uporabnikov cone.
+
+__`` dnevnaKolicina ``__
+> Dnevna količina tople sanitarne vode po osebi.
+
+__`` toplaVodaT ``__
+> Temperatura tople vode v °C.
+
+__`` hladnaVodaT ``__
+> Temperatura hladne vode v °C.
+
+## Prezračevanje
+Določila glede prezračevanja cone, za izračun potrebo po prezračevanju. Posebno pozornost je potrebno nameniti podatkoma
+"**izmenjava**" in "**volumenDovedenegaZraka**", ki sta med seboj povezana in se uporabi enega od njih (ne obeh).
+
+__`` vrsta ``__
+> Vrsta prezračevanja cone. To polje določa tudi ostale parametre podobjekta "prezračevanje". Ena od vrednosti:
+> - "**naravno**"
+> - "**mehansko**"
+> - "**rekuperacija**"
+
+__`` izmenjava ``__
+> Stopnja izmenjave zraka na uro glede na obdobje v letu (v času ogrevanja in v času hlajenja).  
+> Izpolni se to polje ali polje "volumenDovedenegaZraka". Če je podano to polje, se volumen dovodenega zraka izračuna po formuli izmenjava * netoVolumen.  
+>
+> __`` > ogrevanje ``__  
+> Stopnja izmenjava zraka v času ogrevanja.  
+>
+> __`` > hlajenje ``__  
+> Stopnja izmenjava zraka v času hlajenja.
+
+
+__`` volumenDovedenegaZraka ``__
+> Volumen dovedenega zraka zraka na uro. Izpolni se to polje ali polje "izmenjava"
+> Če je podano to polje, se izmenjava izračuna po formuli volumenDovedenegaZraka / netoVolumen
+>
+> __`` > ogrevanje ``__  
+> Volumen dovedenega zraka v času ogrevanja.  
+>
+> __`` > hlajenje ``__  
+> Volumen dovedenega zraka v času hlajenja.
+
+__`` regulacija ``__
+> Vrsta regulacije prezračevanja. Polje se uporabi samo pri vrstah "**mehansko**" in "**rekuperacija**".
+> Ena od vrednosti:
+> - "**brez**"
+> - "**senzorPrisotnosti**"
+> - "**senzorCO2**"
+> - "**senzorStevilaLjudi**"
+
+__`` izkoristek ``__
+> Izkoristek prezračevalnega sistema z rekuperacijo. Samo za vrsto sistema "**rekuperacija**".
+  Številska vrednost od 0..1 (npr 0.9 za 90% izkoristek)
 
 # Primer strukture
 ```
