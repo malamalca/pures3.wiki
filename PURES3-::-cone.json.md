@@ -110,6 +110,34 @@ __`` zavetrovanost ``__
 > - "**enaFasada**" - Ena fasada izpostavljena vetru
 > - "**vecFasad**" - Več fasad izpostavljenih vetru
 
+## Notranji viri
+Specifični sensibilni toplotni tok (TSG tabela 7.1.1). Določajo se za dve časovna bloka - v času ogrevanja (pozimi) in v času hlajenja stavbe. Notranja bremena v energetsko manj zahtevnih stavbah se opredelijo kot povprečne mesečne vrednosti vsote toplotnih tokov, ki jih oddajajo uporabniki, naprave in svetila.  
+Če so notranja bremena toplotnih tokov v stavbi/coni manjša in snovnih tokov večja, kot navaja tabela 7.1.2, se upoštevajo dejanske vrednosti.
+> 
+> | Klasifikacija cone | Spec. senzibilni tok q<sub>s</sub> [W/m²] |
+> |--------------------|------------------------------------------:| 
+> | St-1               | 4,1                                       |
+> | St-2               | 5,1                                       |
+> | St-3               | 5,1                                       |
+> | Go-1               | 22,4                                      |
+> | Ho-1               | 6,0                                       |
+> | Po-1               | 14,6                                      |
+> | Tr-1               | 21,9                                      |
+> | In-1               | po projektu                               |
+> | Sd-1               | 8,8                                       |
+> | Ra-1               | 17,6                                      |
+> | Kn-1               | 17,6                                      |
+> | Iz-1               | 19,5                                      |
+> | Iz-2               | 19,5                                      |
+> | Bo-1               | 13,2                                      |
+> | Sp-1               | 13,3                                      |
+
+__`` ogrevanje ``__
+> Notranji viri v času ogrevanja cone v W/m²
+
+__`` hlajenje ``__
+> Notranji viri v času hlajenja cone v W/m²
+
 # Vsebina podatkov
 
 | Nivo 1             | Nivo 2        | Nivo 3      | Opis        |
