@@ -86,7 +86,7 @@ __`` notranjaTHlajenje ``__
 [__`` > razsvetljava ``__](#razsvetljava)
 > Podobjekt za podatke o razsvetljavi v coni.
 
-[__`` > prezracevanje ``__](#prezracevanje)
+[__`` > prezracevanje ``__](#prezračevanje)
 > Podobjekt za podatke o prezračevanju v coni.
 
 [__`` > ovoj ``__](#ovoj)
@@ -197,6 +197,10 @@ __`` regulacija ``__
 __`` izkoristek ``__
 > Izkoristek prezračevalnega sistema z rekuperacijo. Samo za vrsto sistema "**rekuperacija**".
   Številska vrednost od 0..1 (npr 0.9 za 90% izkoristek)
+
+## Razsvetljava
+
+## Ovoj
 
 # Primer strukture
 ```
