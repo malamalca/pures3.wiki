@@ -199,6 +199,58 @@ __`` izkoristek ``__
   Številska vrednost od 0..1 (npr 0.9 za 90% izkoristek)
 
 ## Razsvetljava
+Pri razsvetljavi sta bistvena podatka "**faktorDnevneSvetlobe**", ki je naveden v izkazu in
+"**mocSvetilk**", ki določa potrebno energijo za razsvetljavo cone. Ostali podatki so namenjeni podrobnem
+izračunu, kjer so podatki določeni po projektu.
+
+__`` faktorDnevneSvetlobe ``__
+> Faktor dnevne svetlobe je številčni podatek med 0..1. Skladno s TSG 8.1.9  
+  Raba energije za osvetlitev stavbe je odvisna tudi od naravne osvetlitve. Skladno s SIST EN 15193-1 se vpliv naravne
+  osvetlitve na rabo energije TSS razsvetljave upošteva skladno s faktorjem dnevne svetlobe FDS, ki je skladno s standardom
+  SIST EN 17037 določen za najbolj osvetljeno polovico energetske cone (FDS<sub>T</sub>), in povprečnim faktorjem dnevne
+  svetlobe FDS<sub>TM</sub>, ki se določi za 95% površine cone zadrževanja v coni (prostoru).  
+  Predpostavi se, da sta faktorja dnevne svetlobe določena pri načrtovanju stavbe in se v izkazu zgolj navedeta za vsako od energetskih con.
+  Pri izračunu rabe električne energije za razsvetljavo se upoštava FDS<sub>T</sub>
+
+__`` mocSvetilk ``__
+> Moč svetil na enoto kondicionirane površine cone v W/m².
+
+__`` faktorZmanjsanjaSvetlobnegaToka ``__
+> Faktor zmanjšanja svetlobnega toka F<sub>C,zn</sub> [-]
+
+__`` faktorPrisotnosti ``__
+> Faktor prisotnosti uporabnikov F<sub>O,zn</sub> [-]
+
+__`` ucinkovitostViraSvetlobe ``__
+> Energijska učinkovitost vira svetlobe η<sub>L</sub> [lm/W]
+
+__`` osvetlitevDelovnePovrsine ``__
+> Projektirana osvetlitev delovne površine E<sub>task</sub> [lx]
+
+__`` faktorZmanjsaneOsvetlitveDelovnePovrsine ``__
+> Faktor zmanjšane osvetlitve delovne površine F<sub>CA</sub> [-]
+
+__`` faktorVzdrzevanja ``__
+> Faktor vzdrževanja svetilk F<sub>MF</sub> [-]
+
+__`` faktorNaravneOsvetlitve ``__
+> Faktor naravne osvetlitve cone F<sub>D,zn</sub> [-]
+
+__`` letnoUrPodnevi ``__
+> Letno število ur delovanje električne razsvetljave v dnevnem času t<sub>D</sub> [-]
+
+__`` letnoUrPonoci ``__
+> Letno število ur delovanje električne razsvetljave v dnevnem času t<sub>N</sub> [-]
+
+__`` varnostna ``__
+> Podatki o vgrajeni varnostni razsvetljavi
+>
+> __`` > energijaZaPolnjenje ``__  
+> Dovedena energija za polnjenje baterij varnostnih sijalk na m² <sub>Ause</sub> [kWh/m²an]
+>
+> __`` > energijaZaDelovanje ``__  
+> Dovedena energija za regulacijo delovanja varnostnih sijalk na m² <sub>Ause</sub> [kWh/m²an]
+
 
 ## Ovoj
 
