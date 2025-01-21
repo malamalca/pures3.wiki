@@ -21,28 +21,29 @@ __`` klasifikacija ``__
 Ena od vrednosti iz seznama "St-1", "St-2", "St-3", "Go-1", "Ho-1", "Po-1", "In-1", "Sd-1", "Ra-1", "Kn-1", "Iz-1", "Iz-2", "Bo-1", "Sp-1"
 
 __`` brutoProstornina ``__
-> Prostornina v m<sup>3</sup>, ki jo omejuje toplotni ovoj cone
+> Prostornina, ki jo omejuje toplotni ovoj cone V<sub>e</sub> [m³]
 
 __`` netoProstornina ``__
-> Prostornina zraka v kondicionirani coni v m<sup>3</sup>
+> Prostornina zraka v kondicionirani coni v V [m³]
 
 __`` ogrevanaPovrsina ``__
-> Kondicionirana površina cone m<sup>2</sup>
+> Kondicionirana površina cone A<sub>use</sub> [m²]
 
 __`` dolzina``__
-> Dolžina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
+> Dolžina cone D [m]
 
 __`` sirina ``__
-> Širina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
+> Širina cone Š [m]
 
 __`` etaznaVisina ``__
-> Etažna višina cone v m. Uporablja se predvsem za določevanje dolžine razvodov.
+> Etažna višina cone H [m]
 
 __`` steviloEtaz ``__
-> Število etaž v coni. Uporablja se predvsem za določevanje dolžine razvodov.
+> Število etaž v coni n [-]
 
 __`` deltaPsi ``__
-> TSG-004, 8.1.2, 3. odstavek:  
+> Dodatek spec. koeficientu transmisijskih toplotnih izgub zaradi toplotnih mostov ΔΨ<sub>tb</sub> [W/(m²K)]
+  TSG-004, 8.1.2, 3. odstavek:  
   Za energetsko manj zahtevne stavbe se vpliv toplotnih mostov lahko upošteva z dodatkom ΔΨ<sub>tb</sub>
   specifičnemu koeficientu transmisijskih toplotnih izgub H'<sub>tr</sub> in sicer z vrednostjo
   ΔΨ<sub>tb</sub>=0,04 W/(m²K) pri novogradnjah in pri rekonstruiranih stavbah, ter z vrednostjo
@@ -55,8 +56,8 @@ __`` deltaPsi ``__
 > PHPures še ne omogoča ročni vnos linijskih in točkovnih toplotnih mostov!
 
 __`` toplotnaKapaciteta ``__
-> Specifična toplotna kapaciteta [J/m²K] na m2 uporabne površine (TSG tabela 8.10.1)  
-> 
+> Specifična toplotna kapaciteta na m2 uporabne površine C [J/m²K]  
+> TSG tabela 8.10.1  
 > | Konstrukcija               | Opis                                                                     | J/m²K     |
 > |----------------------------|--------------------------------------------------------------------------|----------:| 
 > | okna, vrata                |                                                                          | 0         |
@@ -67,12 +68,12 @@ __`` toplotnaKapaciteta ``__
 > | zelo težke konstrukcije    | >12 cm polne opeke ali betona,..                                         | 370.000   |
 
 __`` notranjaTOgrevanje ``__
-> Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)  
-  Stanovanjske stavbe 20°C, ostale 22°C
+> Notranja operativna temperatura v času ogrevanja θ<sub>op</sub> [°C]  
+  TSG tabela 6.1.2: Stanovanjske stavbe 20°C, ostale 22°C
 
 __`` notranjaTHlajenje ``__
-> Notranja temperatura v času ogrevanja (TSG tabela 6.1.2)  
-  Stanovanjske stavbe 26°C, ostale 25°C
+> Notranja operativna temperatura v času hlajenja θ<sub>op</sub> [°C]  
+  TSG tabela 6.1.2: Stanovanjske stavbe 26°C, ostale 25°C
 
 [__`` > infiltracija ``__](#infiltracija)
 > Podobjekt za infiltracijo zraka v coni.
@@ -95,7 +96,7 @@ __`` notranjaTHlajenje ``__
 ## Infiltracija
 
 __`` n50 ``__
-> Stopnja tesnosti stavbe [h<sup>-1</sup>]  
+> Stopnja tesnosti stavbe n<sub>50</sub> [h<sup>-1</sup>]  
   Število izmenjav zraka pri dogovorjeni (predpisani) razliki v zračnem tlaku v stavbi in v okolici,
   ki se ustvari z ventilatorjem v času preizkusa tesnosti, če ni navedeno drugače, pri 50 Pa
 
@@ -133,10 +134,10 @@ Specifični sensibilni toplotni tok (TSG tabela 7.1.1). Določajo se za dve čas
 > | Sp-1               | 13,3                                      |
 
 __`` ogrevanje ``__
-> Notranji viri v času ogrevanja cone v W/m²
+> Specifični senzibilni toplotni tok v času ogrevanja cone q<sub>s</sub> [W/m²]
 
 __`` hlajenje ``__
-> Notranji viri v času hlajenja cone v W/m²
+> Specifični senzibilni toplotni tok v času hlajenja cone q<sub>s</sub> [W/m²]
 
 ## TSV
 Potrebe po topli sanitarni vodi. V primeru, da se v podobjektu TSV posameznih parametrov sanitarne vode ne podaja,
@@ -144,16 +145,16 @@ se avtomatsko upoštavajo parametri po TSG oz. po standardu. Če podobjekta "TSV
 za pripravo tople sanitarne vode znašala 0.
 
 __`` steviloOseb ``__
-> Število oseb/uporabnikov cone.
+> Število oseb/uporabnikov cone n<sub>os</sub> [-]
 
 __`` dnevnaKolicina ``__
-> Dnevna količina tople sanitarne vode po osebi.
+> Dnevna količina tople sanitarne vode po osebi V<sub>W,os,d</sub> [lit/d]
 
 __`` toplaVodaT ``__
-> Temperatura tople vode v °C.
+> Temperatura TSV na iztočnem mestu θ<sub>w,h</sub> °C.
 
 __`` hladnaVodaT ``__
-> Temperatura hladne vode v °C.
+> Temperatura hladne vodovodne vode na vstopu v stavbo θ<sub>w,c</sub> °C.
 
 ## Prezračevanje
 Določila glede prezračevanja cone, za izračun potrebo po prezračevanju. Posebno pozornost je potrebno nameniti podatkoma
@@ -166,14 +167,14 @@ __`` vrsta ``__
 > - "**rekuperacija**"
 
 __`` izmenjava ``__
-> Stopnja izmenjave zraka na uro glede na obdobje v letu (v času ogrevanja in v času hlajenja).  
+> Število izmenjav zraka na uro glede na obdobje v letu (v času ogrevanja in v času hlajenja).  
 > Izpolni se to polje ali polje "volumenDovedenegaZraka". Če je podano to polje, se volumen dovodenega zraka izračuna po formuli izmenjava * netoVolumen.  
 >
 > __`` > ogrevanje ``__  
-> Stopnja izmenjava zraka v času ogrevanja.  
+> Število izmenjav zraka v času ogrevanja n [1/h]  
 >
 > __`` > hlajenje ``__  
-> Stopnja izmenjava zraka v času hlajenja.
+> Število izmenjav zraka v času hlajenja n [1/h]
 
 
 __`` volumenDovedenegaZraka ``__
@@ -181,10 +182,10 @@ __`` volumenDovedenegaZraka ``__
 > Če je podano to polje, se izmenjava izračuna po formuli volumenDovedenegaZraka / netoVolumen
 >
 > __`` > ogrevanje ``__  
-> Volumen dovedenega zraka v času ogrevanja.  
+> Količina dovedenega zraka v času ogrevanja V [m³/h]  
 >
 > __`` > hlajenje ``__  
-> Volumen dovedenega zraka v času hlajenja.
+> Količina dovedenega zraka v času hlajenja V [m³/h]
 
 __`` regulacija ``__
 > Vrsta regulacije prezračevanja. Polje se uporabi samo pri vrstah "**mehansko**" in "**rekuperacija**".
@@ -195,7 +196,7 @@ __`` regulacija ``__
 > - "**senzorStevilaLjudi**"
 
 __`` izkoristek ``__
-> Izkoristek prezračevalnega sistema z rekuperacijo. Samo za vrsto sistema "**rekuperacija**".
+> Referenčni izkoristek vračanja toplote prezračevalnega sistema z rekuperacijo η<sub>V</sub> [-]
   Številska vrednost od 0..1 (npr 0.9 za 90% izkoristek)
 
 ## Razsvetljava
@@ -204,7 +205,8 @@ Pri razsvetljavi sta bistvena podatka "**faktorDnevneSvetlobe**", ki je naveden 
 izračunu, kjer so podatki določeni po projektu.
 
 __`` faktorDnevneSvetlobe ``__
-> Faktor dnevne svetlobe je številčni podatek med 0..1. Skladno s TSG 8.1.9  
+> Faktor dnevne svetlobe FDS<sub>T</sub> [-]
+  Številčni podatek med 0..1. Skladno s TSG 8.1.9  
   Raba energije za osvetlitev stavbe je odvisna tudi od naravne osvetlitve. Skladno s SIST EN 15193-1 se vpliv naravne
   osvetlitve na rabo energije TSS razsvetljave upošteva skladno s faktorjem dnevne svetlobe FDS, ki je skladno s standardom
   SIST EN 17037 določen za najbolj osvetljeno polovico energetske cone (FDS<sub>T</sub>), in povprečnim faktorjem dnevne
@@ -213,7 +215,7 @@ __`` faktorDnevneSvetlobe ``__
   Pri izračunu rabe električne energije za razsvetljavo se upoštava FDS<sub>T</sub>
 
 __`` mocSvetilk ``__
-> Moč svetil na enoto kondicionirane površine cone v W/m².
+> Specifična električna moč svetill na enoto kondicionirane površine cone P'<sub>L,zn</sub> W/m²
 
 __`` faktorZmanjsanjaSvetlobnegaToka ``__
 > Faktor zmanjšanja svetlobnega toka F<sub>C,zn</sub> [-]
@@ -240,16 +242,16 @@ __`` letnoUrPodnevi ``__
 > Letno število ur delovanje električne razsvetljave v dnevnem času t<sub>D</sub> [-]
 
 __`` letnoUrPonoci ``__
-> Letno število ur delovanje električne razsvetljave v dnevnem času t<sub>N</sub> [-]
+> Letno število ur delovanje električne razsvetljave v nočnem času t<sub>N</sub> [-]
 
 __`` varnostna ``__
 > Podatki o vgrajeni varnostni razsvetljavi
 >
 > __`` > energijaZaPolnjenje ``__  
-> Dovedena energija za polnjenje baterij varnostnih sijalk na m² <sub>Ause</sub> [kWh/m²an]
+> Dovedena energija za polnjenje baterij varnostnih sijalk na m² uporabne površine W<sub>pe,zn,an</sub> [kWh/m²an]
 >
 > __`` > energijaZaDelovanje ``__  
-> Dovedena energija za regulacijo delovanja varnostnih sijalk na m² <sub>Ause</sub> [kWh/m²an]
+> Dovedena energija za regulacijo delovanja varnostnih sijalk na m² uporabne površine W<sub>pe,zn,an</sub> [kWh/m²an]
 
 
 ## Ovoj
